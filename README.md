@@ -201,7 +201,7 @@ REST backend for restaurants, menus, orders, delivery assignment and live order 
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
 
-[![View](https://img.shields.io/badge/View%20Repository-22D3EE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prathvisita/Food-Delivery-Backend)
+[![View](https://img.shields.io/badge/View%20Repository-22D3EE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prathvisita/food-delivery-backend)
 
 ### <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2322d3ee" width="24" height="24" align="absmiddle">  Student Management System
 
@@ -212,7 +212,7 @@ Spring Boot backend for managing student records through REST APIs.
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
 
 [![View](https://img.shields.io/badge/View%20Repository-22D3EE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prathvisita/Student-Management-System)
-
+[![View](https://img.shields.io/badge/View%20Repository-22D3EE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prathvisita/Ecommerce_Backend_project)
 <!-- If your repo names are different, change the three links above to match exactly -->
 
 ---
